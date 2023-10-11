@@ -25,3 +25,38 @@ public class Main {
     }
 }
 ```
+
+java: incompatible types: int cannot be converted to java.lang.String
+
+(String 변수에 int형의 값을 넣으려고 하는 경우)
+
+ 
+
+java: incompatible types: java.lang.String cannot be converted to int
+
+(int형 변수에 String 값을 넣으려고 하는 경우)
+
+ 
+
+등의 에러가 발생하는 경우 형변환이 필요합니다.
+```
+String strNum = "999";
+int intNum;
+float fltNum;
+double douNum; 
+
+intNum = Integer.valueOf(strNum);
+fltNum = Float.valueOf(strNum);
+douNum = Double.valueOf(strNum);
+```
+
+```
+int intNum = 111;
+float fltNum = 1.1f;
+double douNum = 1.45;
+String strNum = new String();
+
+strNum = String.valueOf(intNum);
+strNum = String.valueOf(fltNum);
+strNum = String.valueOf(douNum);
+```
