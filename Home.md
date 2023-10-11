@@ -77,3 +77,70 @@ strNum = String.valueOf(douNum);
 
 qcy 윈도우
 (1) 장치 및 프린터 --> 블루투스 기기 선택 --> 속성 --> 서비스 탭 -->  핸즈 프리 및 전화 통신의 체크를 없앤 후 확인
+
+컨 D 한줄복사
+컨 Y 한줄 삭제
+
+Alt +Shift+↑/↓ – 줄 이동
+Ctrl+위쪽 방향키 또는 Ctrl+아래쪽 방향키 - 스크롤
+
+컨트롤 / 통쨰로주석
+```
+import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+//        for (int i = 1; i < 10; i++) {
+//            System.out.println(i+"단");
+//            for (int j = 1; j < 10; j++) {
+//                System.out.println(i+"*"+j+"="+i*j);
+//
+//            }
+//            System.out.println("");
+//        }
+
+        System.out.println("출력할 단에 해당하는 숫자를 입력하세요.");
+        Scanner scan=new Scanner(System.in);
+        int scanNumber= scan.nextInt();
+        System.out.println(scanNumber+"단의 구구단 결과는 ");
+        for (int i = 0; i < 9; i++) {
+            int result = scanNumber * (i+1);
+
+            System.out.println(scanNumber+"*"+(i+1)+"="+result);
+
+        }
+
+        }
+    }
+```
+
+
+
+
+강제개행 System.lineSeparator()
+
+
+```
+ public static int[] calculate(int number) {
+        int[] result = new int[9];
+        for (int i = 0; i < result.length; i++) {
+            result[i] = number * (i + 1);
+        }
+        return result;
+    }
+
+
+    public static void print(int[] result) {
+        for (int i = 0; i < result.length; i++) {
+            System.out.println(result[i]);
+
+        }
+    }
+```
+
+```
+Scanner scan = new Scanner(System.in);
+        System.out.println("숫자 입력");
+        int scanNumber = scan.nextInt();
+        int[] result = calculate(scanNumber);
+        print(result);
+```
