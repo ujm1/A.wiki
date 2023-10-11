@@ -1,4 +1,4 @@
-## 시험용
+## 기록용
 가나다라마
 
 * 일
@@ -60,3 +60,20 @@ strNum = String.valueOf(intNum);
 strNum = String.valueOf(fltNum);
 strNum = String.valueOf(douNum);
 ```
+
+
+.zshrc
+
+.bashrc
+
+윈도우 탐색기에서 C:\Users\woaks\Desktop\java1-master\Programming
+
+라는 경로는 리눅스 우분투에서
+
+/mnt/c/Users/woaks/Desktop/java1-master/Programming
+
+로 변환해야 한다. (cd 등)
+
+
+qcy 윈도우
+(1) 장치 및 프린터 --> 블루투스 기기 선택 --> 속성 --> 서비스 탭 -->  핸즈 프리 및 전화 통신의 체크를 없앤 후 확인
